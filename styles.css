@@ -1004,3 +1004,19 @@ body::after {
   border: none;
   background: #fff; /* Fondo blanco para que el PDF se vea bien */
 }
+
+.footer-copy {
+  font-size: 0.95rem; /* Puedes subirlo a 1rem o 1.05rem si lo quieres aún más grande */
+}
+
+.footer-copy a,
+.footer-copy a:visited {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-copy a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
